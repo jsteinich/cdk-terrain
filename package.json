@@ -67,6 +67,7 @@
         "jest": "^30.5.2",
         "knip": "^6.57.0",
         "lint-staged": "^15.5.2",
+        "npm-check-updates": "22.2.9",
         "nx": "23.3.3",
         "prettier": "^3.10.3",
         "publib": "^0.3.19",
